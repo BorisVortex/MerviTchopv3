@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mervi Tchop</string>
+    <string name="gestion_des_commandes">📋 Gestion des commandes</string>
+    <string name="suivez_et_g_rez_toutes_les_commandes">Suivez et gérez toutes les commandes</string>
+    <string name="aucune_commande_dans_cette_cat_gorie">Aucune commande dans cette catégorie</string>
+    <string name="txt_accueil">Accueil</string>
+    <string name="txt_commande">Commandes</string>
+</resources>

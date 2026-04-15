@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml — MODE CLAIR -->
+<resources>
+
+    <!-- == Marque == -->
+    <color name="colorPrimary">#C0392B</color>
+    <color name="colorPrimaryDark">#96281B</color>
+    <color name="colorAccent">#F39C12</color>
+
+    <!-- == Fond & surfaces (clair) == -->
+    <color name="colorBackground">#F5EFE6</color>
+    <color name="colorCard">#FFFFFF</color>
+    <color name="colorSurface">#FDF6EC</color>
+    <color name="colorDivider">#E8DDD5</color>
+
+    <!-- == Texte (clair) == -->
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#7D6E63</color>
+    <color name="colorTextHint">#B0A09A</color>
+
+    <!-- == Navigation (clair) == -->
+    <color name="navSelected">#C0392B</color>
+    <color name="navUnselected">#B0A09A</color>
+
+    <!-- == Statuts commandes == -->
+    <color name="statusPending">#E67E22</color>
+    <color name="statusConfirmed">#2980B9</color>
+    <color name="statusPreparing">#8E44AD</color>
+    <color name="statusReady">#16A085</color>
+    <color name="statusDelivered">#27AE60</color>
+    <color name="statusCancelled">#E74C3C</color>
+
+    <!-- == Commun == -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- == Shimmer (clair) == -->
+    <color name="shimmerBase">#E0E0E0</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+
+    <!-- == Mode sombre (défini ici aussi pour référence,
+         sera surchargé par values-night/colors.xml) == -->
+    <color name="darkBackground">#121212</color>
+    <color name="darkCard">#1E1E1E</color>
+    <color name="darkSurface">#2C2C2C</color>
+    <color name="darkDivider">#2E2E2E</color>
+    <color name="darkTextPrimary">#F0F0F0</color>
+    <color name="darkTextSecondary">#9E9E9E</color>
+    <color name="darkTextHint">#616161</color>
+
+</resources>

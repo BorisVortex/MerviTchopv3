@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197317086102",
+    "project_id": "mervitchop-31001",
+    "storage_bucket": "mervitchop-31001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197317086102:android:e7a33492039113d8c0abb7",
+        "android_client_info": {
+          "package_name": "com.vortex.mervitchop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbvu7-EIjf14CwoIxX83RQc0a61fPvLTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
